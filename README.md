@@ -29,3 +29,6 @@ The trailing `c` in `paganic` stands for **China**. `paganic` is the CN release 
 - `pagani`：OnePlus 13T / 13Ts 的发布线。
 - `paganic`：`pagani` 的 CN（中国）发布版，仅对应 OnePlus 13T；后缀 `c` 即 China。
 - 两者同源，区别只在目标机型和区域配置。
+
+fxxk OnePlus to let me pass unlock bootloader test(deeptest)
+fxxk LHBM
